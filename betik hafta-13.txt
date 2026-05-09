@@ -1,0 +1,16 @@
+isim=prompt("isim yaz");
+a="";
+if(isim=="yankı"){
+    for( let i =0; i<isim.length;i++){
+        alert(isim[i]);
+    }  
+}
+else if(isim=="hurlika"){
+    for (let i = isim.length-1; i>=0; i--){
+         a=a+isim[i];
+        alert(a);
+    }
+    }
+else{
+    alert("hata");
+}
